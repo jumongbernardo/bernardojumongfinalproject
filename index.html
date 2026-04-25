@@ -51,8 +51,6 @@
                 transform: rotate(360deg)
             }
         }
-
-        /* background */
         .bg-blur {
             position: fixed;
             border-radius: 50%;
@@ -116,8 +114,6 @@
                 transform: scale(2)
             }
         }
-
-        /* NAV */
         nav {
             position: fixed;
             top: 0;
@@ -162,7 +158,6 @@
             cursor: pointer;
         }
 
-        /* pages */
         .page {
             position: fixed;
             inset: 0;
@@ -185,7 +180,6 @@
             flex-wrap: wrap;
         }
 
-        /* hero */
         .hero-text {
             max-width: 650px
         }
@@ -355,7 +349,6 @@
             opacity: 1
         }
 
-        /* single project showcase */
         .showcase {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -505,7 +498,6 @@
         }
     </style>
 </head>
-
 <body>
 
     <div id="loader">
@@ -530,7 +522,6 @@
 
     <div id="topBtn" onclick="showPage('home')">↑</div>
 
-    <!-- HOME -->
     <section id="home" class="page">
         <div class="hero-text">
             <h3>Hello I'm</h3>
@@ -605,8 +596,6 @@
         </div>
     </section>
 
-
-    <!-- REPLACED projects grid with SINGLE PROJECT SHOWCASE -->
     <section id="projects" class="page">
         <div class="section-wrap">
             <h2 class="title">Featured Project</h2>
@@ -675,7 +664,6 @@
             }, 1200)
         });
 
-        /* stars */
         for (let i = 0; i < 100; i++) {
             let s = document.createElement('div');
             s.className = 'star';
